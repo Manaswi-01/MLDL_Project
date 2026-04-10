@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Uploads (temp audio files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Build output
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
